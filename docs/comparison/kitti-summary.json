@@ -1,0 +1,44 @@
+{
+  "dataset": "kitti",
+  "frames": 24,
+  "reference_pixels": 1739368,
+  "max_reference_m": 80.0,
+  "display_error_limit_m": 10.0,
+  "dav2_short_side": 266,
+  "video_fps": null,
+  "max_pair_delta_ms": null,
+  "models": {
+    "Depth Pro 2 S": {
+      "pixels": 1739092,
+      "signed_min_m": -58.917179107666016,
+      "signed_max_m": 4272.08349609375,
+      "signed_mean_m": -0.9862528121759878,
+      "signed_median_m": -0.5408439636230469,
+      "abs_min_m": 9.5367431640625e-07,
+      "abs_max_m": 4272.08349609375,
+      "mae_m": 2.6825047278611907,
+      "abs_median_m": 1.098374605178833,
+      "abs_p95_m": 10.698849868774412,
+      "rmse_m": 8.302896153415682,
+      "abs_rel": 0.13897213076293488,
+      "prediction_coverage": 0.9998413216754591,
+      "common_coverage": 0.9998413216754591
+    },
+    "DAV2 Metric Small": {
+      "pixels": 1739092,
+      "signed_min_m": -32.997379302978516,
+      "signed_max_m": 56.65092849731445,
+      "signed_mean_m": 16.324768585702152,
+      "signed_median_m": 14.033356666564941,
+      "abs_min_m": 0.000133514404296875,
+      "abs_max_m": 56.65092849731445,
+      "mae_m": 16.449439176690056,
+      "abs_median_m": 14.05650520324707,
+      "abs_p95_m": 34.05764541625976,
+      "rmse_m": 18.52599165739309,
+      "abs_rel": 1.2161846651844188,
+      "prediction_coverage": 1.0,
+      "common_coverage": 0.9998413216754591
+    }
+  }
+}

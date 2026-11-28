@@ -1,0 +1,19 @@
+depth_cam:
+  ros__parameters:
+    # Both backends use CPU. Topic names and sensor QoS inherit config/depth.yaml.
+    backend: depth_pro_2          # or dav2_metric
+    cpu_threads: 4
+    sample_every_n: 1
+    input_queue_depth: 2         # Absorb short scheduling stalls, then replace the oldest.
+    depth_pro:
+      device: cpu
+      model: depthpro2-s
+      precision: fp32            # Retains metric accuracy on this CPU speed profile
+      max_side: 224
+      window: 4
+    dav2:
+      device: cpu
+      scene: indoor
+      precision: fp32
+      short_side: 140
+      canvas_width: 0            # 252 x 140 for this 16:9 profile

@@ -1,0 +1,2498 @@
+[
+  {
+    "rgb": "rgbd_dataset_freiburg1_desk/rgb/1305031460.059659.png",
+    "depth": "rgbd_dataset_freiburg1_desk/depth/1305031460.043717.png",
+    "timestamp": 1305031460.059659,
+    "depth_timestamp": 1305031460.043717,
+    "sequence": "rgbd_dataset_freiburg1_desk",
+    "meters_per_unit": 0.0002,
+    "k": [
+      517.3,
+      0,
+      318.6,
+      0,
+      516.5,
+      255.3,
+      0,
+      0,
+      1
+    ],
+    "d": [
+      0.2624,
+      -0.9531,
+      -0.0054,
+      0.0026,
+      1.1633
+    ]
+  },
+  {
+    "rgb": "rgbd_dataset_freiburg1_desk/rgb/1305031460.091717.png",
+    "depth": "rgbd_dataset_freiburg1_desk/depth/1305031460.079449.png",
+    "timestamp": 1305031460.091717,
+    "depth_timestamp": 1305031460.079449,
+    "sequence": "rgbd_dataset_freiburg1_desk",
+    "meters_per_unit": 0.0002,
+    "k": [
+      517.3,
+      0,
+      318.6,
+      0,
+      516.5,
+      255.3,
+      0,
+      0,
+      1
+    ],
+    "d": [
+      0.2624,
+      -0.9531,
+      -0.0054,
+      0.0026,
+      1.1633
+    ]
+  },
+  {
+    "rgb": "rgbd_dataset_freiburg1_desk/rgb/1305031460.127690.png",
+    "depth": "rgbd_dataset_freiburg1_desk/depth/1305031460.111951.png",
+    "timestamp": 1305031460.12769,
+    "depth_timestamp": 1305031460.111951,
+    "sequence": "rgbd_dataset_freiburg1_desk",
+    "meters_per_unit": 0.0002,
+    "k": [
+      517.3,
+      0,
+      318.6,
+      0,
+      516.5,
+      255.3,
+      0,
+      0,
+      1
+    ],
+    "d": [
+      0.2624,
+      -0.9531,
+      -0.0054,
+      0.0026,
+      1.1633
+    ]
+  },
+  {
+    "rgb": "rgbd_dataset_freiburg1_desk/rgb/1305031460.159678.png",
+    "depth": "rgbd_dataset_freiburg1_desk/depth/1305031460.144204.png",
+    "timestamp": 1305031460.159678,
+    "depth_timestamp": 1305031460.144204,
+    "sequence": "rgbd_dataset_freiburg1_desk",
+    "meters_per_unit": 0.0002,
+    "k": [
+      517.3,
+      0,
+      318.6,
+      0,
+      516.5,
+      255.3,
+      0,
+      0,
+      1
+    ],
+    "d": [
+      0.2624,
+      -0.9531,
+      -0.0054,
+      0.0026,
+      1.1633
+    ]
+  },
+  {
+    "rgb": "rgbd_dataset_freiburg1_desk/rgb/1305031460.191559.png",
+    "depth": "rgbd_dataset_freiburg1_desk/depth/1305031460.178730.png",
+    "timestamp": 1305031460.191559,
+    "depth_timestamp": 1305031460.17873,
+    "sequence": "rgbd_dataset_freiburg1_desk",
+    "meters_per_unit": 0.0002,
+    "k": [
+      517.3,
+      0,
+      318.6,
+      0,
+      516.5,
+      255.3,
+      0,
+      0,
+      1
+    ],
+    "d": [
+      0.2624,
+      -0.9531,
+      -0.0054,
+      0.0026,
+      1.1633
+    ]
+  },
+  {
+    "rgb": "rgbd_dataset_freiburg1_desk/rgb/1305031460.227761.png",
+    "depth": "rgbd_dataset_freiburg1_desk/depth/1305031460.243467.png",
+    "timestamp": 1305031460.227761,
+    "depth_timestamp": 1305031460.243467,
+    "sequence": "rgbd_dataset_freiburg1_desk",
+    "meters_per_unit": 0.0002,
+    "k": [
+      517.3,
+      0,
+      318.6,
+      0,
+      516.5,
+      255.3,
+      0,
+      0,
+      1
+    ],
+    "d": [
+      0.2624,
+      -0.9531,
+      -0.0054,
+      0.0026,
+      1.1633
+    ]
+  },
+  {
+    "rgb": "rgbd_dataset_freiburg1_desk/rgb/1305031460.259667.png",
+    "depth": "rgbd_dataset_freiburg1_desk/depth/1305031460.279164.png",
+    "timestamp": 1305031460.259667,
+    "depth_timestamp": 1305031460.279164,
+    "sequence": "rgbd_dataset_freiburg1_desk",
+    "meters_per_unit": 0.0002,
+    "k": [
+      517.3,
+      0,
+      318.6,
+      0,
+      516.5,
+      255.3,
+      0,
+      0,
+      1
+    ],
+    "d": [
+      0.2624,
+      -0.9531,
+      -0.0054,
+      0.0026,
+      1.1633
+    ]
+  },
+  {
+    "rgb": "rgbd_dataset_freiburg1_desk/rgb/1305031460.327512.png",
+    "depth": "rgbd_dataset_freiburg1_desk/depth/1305031460.342879.png",
+    "timestamp": 1305031460.327512,
+    "depth_timestamp": 1305031460.342879,
+    "sequence": "rgbd_dataset_freiburg1_desk",
+    "meters_per_unit": 0.0002,
+    "k": [
+      517.3,
+      0,
+      318.6,
+      0,
+      516.5,
+      255.3,
+      0,
+      0,
+      1
+    ],
+    "d": [
+      0.2624,
+      -0.9531,
+      -0.0054,
+      0.0026,
+      1.1633
+    ]
+  },
+  {
+    "rgb": "rgbd_dataset_freiburg1_desk/rgb/1305031460.359630.png",
+    "depth": "rgbd_dataset_freiburg1_desk/depth/1305031460.377806.png",
+    "timestamp": 1305031460.35963,
+    "depth_timestamp": 1305031460.377806,
+    "sequence": "rgbd_dataset_freiburg1_desk",
+    "meters_per_unit": 0.0002,
+    "k": [
+      517.3,
+      0,
+      318.6,
+      0,
+      516.5,
+      255.3,
+      0,
+      0,
+      1
+    ],
+    "d": [
+      0.2624,
+      -0.9531,
+      -0.0054,
+      0.0026,
+      1.1633
+    ]
+  },
+  {
+    "rgb": "rgbd_dataset_freiburg1_desk/rgb/1305031460.391611.png",
+    "depth": "rgbd_dataset_freiburg1_desk/depth/1305031460.409883.png",
+    "timestamp": 1305031460.391611,
+    "depth_timestamp": 1305031460.409883,
+    "sequence": "rgbd_dataset_freiburg1_desk",
+    "meters_per_unit": 0.0002,
+    "k": [
+      517.3,
+      0,
+      318.6,
+      0,
+      516.5,
+      255.3,
+      0,
+      0,
+      1
+    ],
+    "d": [
+      0.2624,
+      -0.9531,
+      -0.0054,
+      0.0026,
+      1.1633
+    ]
+  },
+  {
+    "rgb": "rgbd_dataset_freiburg1_desk/rgb/1305031460.427477.png",
+    "depth": "rgbd_dataset_freiburg1_desk/depth/1305031460.444036.png",
+    "timestamp": 1305031460.427477,
+    "depth_timestamp": 1305031460.444036,
+    "sequence": "rgbd_dataset_freiburg1_desk",
+    "meters_per_unit": 0.0002,
+    "k": [
+      517.3,
+      0,
+      318.6,
+      0,
+      516.5,
+      255.3,
+      0,
+      0,
+      1
+    ],
+    "d": [
+      0.2624,
+      -0.9531,
+      -0.0054,
+      0.0026,
+      1.1633
+    ]
+  },
+  {
+    "rgb": "rgbd_dataset_freiburg1_desk/rgb/1305031460.491504.png",
+    "depth": "rgbd_dataset_freiburg1_desk/depth/1305031460.479856.png",
+    "timestamp": 1305031460.491504,
+    "depth_timestamp": 1305031460.479856,
+    "sequence": "rgbd_dataset_freiburg1_desk",
+    "meters_per_unit": 0.0002,
+    "k": [
+      517.3,
+      0,
+      318.6,
+      0,
+      516.5,
+      255.3,
+      0,
+      0,
+      1
+    ],
+    "d": [
+      0.2624,
+      -0.9531,
+      -0.0054,
+      0.0026,
+      1.1633
+    ]
+  },
+  {
+    "rgb": "rgbd_dataset_freiburg1_desk/rgb/1305031460.527570.png",
+    "depth": "rgbd_dataset_freiburg1_desk/depth/1305031460.544245.png",
+    "timestamp": 1305031460.52757,
+    "depth_timestamp": 1305031460.544245,
+    "sequence": "rgbd_dataset_freiburg1_desk",
+    "meters_per_unit": 0.0002,
+    "k": [
+      517.3,
+      0,
+      318.6,
+      0,
+      516.5,
+      255.3,
+      0,
+      0,
+      1
+    ],
+    "d": [
+      0.2624,
+      -0.9531,
+      -0.0054,
+      0.0026,
+      1.1633
+    ]
+  },
+  {
+    "rgb": "rgbd_dataset_freiburg1_desk/rgb/1305031460.559647.png",
+    "depth": "rgbd_dataset_freiburg1_desk/depth/1305031460.579561.png",
+    "timestamp": 1305031460.559647,
+    "depth_timestamp": 1305031460.579561,
+    "sequence": "rgbd_dataset_freiburg1_desk",
+    "meters_per_unit": 0.0002,
+    "k": [
+      517.3,
+      0,
+      318.6,
+      0,
+      516.5,
+      255.3,
+      0,
+      0,
+      1
+    ],
+    "d": [
+      0.2624,
+      -0.9531,
+      -0.0054,
+      0.0026,
+      1.1633
+    ]
+  },
+  {
+    "rgb": "rgbd_dataset_freiburg1_desk/rgb/1305031460.627625.png",
+    "depth": "rgbd_dataset_freiburg1_desk/depth/1305031460.612190.png",
+    "timestamp": 1305031460.627625,
+    "depth_timestamp": 1305031460.61219,
+    "sequence": "rgbd_dataset_freiburg1_desk",
+    "meters_per_unit": 0.0002,
+    "k": [
+      517.3,
+      0,
+      318.6,
+      0,
+      516.5,
+      255.3,
+      0,
+      0,
+      1
+    ],
+    "d": [
+      0.2624,
+      -0.9531,
+      -0.0054,
+      0.0026,
+      1.1633
+    ]
+  },
+  {
+    "rgb": "rgbd_dataset_freiburg1_desk/rgb/1305031460.659764.png",
+    "depth": "rgbd_dataset_freiburg1_desk/depth/1305031460.644011.png",
+    "timestamp": 1305031460.659764,
+    "depth_timestamp": 1305031460.644011,
+    "sequence": "rgbd_dataset_freiburg1_desk",
+    "meters_per_unit": 0.0002,
+    "k": [
+      517.3,
+      0,
+      318.6,
+      0,
+      516.5,
+      255.3,
+      0,
+      0,
+      1
+    ],
+    "d": [
+      0.2624,
+      -0.9531,
+      -0.0054,
+      0.0026,
+      1.1633
+    ]
+  },
+  {
+    "rgb": "rgbd_dataset_freiburg1_desk/rgb/1305031460.691671.png",
+    "depth": "rgbd_dataset_freiburg1_desk/depth/1305031460.679350.png",
+    "timestamp": 1305031460.691671,
+    "depth_timestamp": 1305031460.67935,
+    "sequence": "rgbd_dataset_freiburg1_desk",
+    "meters_per_unit": 0.0002,
+    "k": [
+      517.3,
+      0,
+      318.6,
+      0,
+      516.5,
+      255.3,
+      0,
+      0,
+      1
+    ],
+    "d": [
+      0.2624,
+      -0.9531,
+      -0.0054,
+      0.0026,
+      1.1633
+    ]
+  },
+  {
+    "rgb": "rgbd_dataset_freiburg1_desk/rgb/1305031460.727675.png",
+    "depth": "rgbd_dataset_freiburg1_desk/depth/1305031460.711684.png",
+    "timestamp": 1305031460.727675,
+    "depth_timestamp": 1305031460.711684,
+    "sequence": "rgbd_dataset_freiburg1_desk",
+    "meters_per_unit": 0.0002,
+    "k": [
+      517.3,
+      0,
+      318.6,
+      0,
+      516.5,
+      255.3,
+      0,
+      0,
+      1
+    ],
+    "d": [
+      0.2624,
+      -0.9531,
+      -0.0054,
+      0.0026,
+      1.1633
+    ]
+  },
+  {
+    "rgb": "rgbd_dataset_freiburg1_desk/rgb/1305031460.759667.png",
+    "depth": "rgbd_dataset_freiburg1_desk/depth/1305031460.743767.png",
+    "timestamp": 1305031460.759667,
+    "depth_timestamp": 1305031460.743767,
+    "sequence": "rgbd_dataset_freiburg1_desk",
+    "meters_per_unit": 0.0002,
+    "k": [
+      517.3,
+      0,
+      318.6,
+      0,
+      516.5,
+      255.3,
+      0,
+      0,
+      1
+    ],
+    "d": [
+      0.2624,
+      -0.9531,
+      -0.0054,
+      0.0026,
+      1.1633
+    ]
+  },
+  {
+    "rgb": "rgbd_dataset_freiburg1_desk/rgb/1305031460.791660.png",
+    "depth": "rgbd_dataset_freiburg1_desk/depth/1305031460.779201.png",
+    "timestamp": 1305031460.79166,
+    "depth_timestamp": 1305031460.779201,
+    "sequence": "rgbd_dataset_freiburg1_desk",
+    "meters_per_unit": 0.0002,
+    "k": [
+      517.3,
+      0,
+      318.6,
+      0,
+      516.5,
+      255.3,
+      0,
+      0,
+      1
+    ],
+    "d": [
+      0.2624,
+      -0.9531,
+      -0.0054,
+      0.0026,
+      1.1633
+    ]
+  },
+  {
+    "rgb": "rgbd_dataset_freiburg1_desk/rgb/1305031460.827660.png",
+    "depth": "rgbd_dataset_freiburg1_desk/depth/1305031460.843836.png",
+    "timestamp": 1305031460.82766,
+    "depth_timestamp": 1305031460.843836,
+    "sequence": "rgbd_dataset_freiburg1_desk",
+    "meters_per_unit": 0.0002,
+    "k": [
+      517.3,
+      0,
+      318.6,
+      0,
+      516.5,
+      255.3,
+      0,
+      0,
+      1
+    ],
+    "d": [
+      0.2624,
+      -0.9531,
+      -0.0054,
+      0.0026,
+      1.1633
+    ]
+  },
+  {
+    "rgb": "rgbd_dataset_freiburg1_desk/rgb/1305031460.859714.png",
+    "depth": "rgbd_dataset_freiburg1_desk/depth/1305031460.879093.png",
+    "timestamp": 1305031460.859714,
+    "depth_timestamp": 1305031460.879093,
+    "sequence": "rgbd_dataset_freiburg1_desk",
+    "meters_per_unit": 0.0002,
+    "k": [
+      517.3,
+      0,
+      318.6,
+      0,
+      516.5,
+      255.3,
+      0,
+      0,
+      1
+    ],
+    "d": [
+      0.2624,
+      -0.9531,
+      -0.0054,
+      0.0026,
+      1.1633
+    ]
+  },
+  {
+    "rgb": "rgbd_dataset_freiburg1_desk/rgb/1305031460.891774.png",
+    "depth": "rgbd_dataset_freiburg1_desk/depth/1305031460.911313.png",
+    "timestamp": 1305031460.891774,
+    "depth_timestamp": 1305031460.911313,
+    "sequence": "rgbd_dataset_freiburg1_desk",
+    "meters_per_unit": 0.0002,
+    "k": [
+      517.3,
+      0,
+      318.6,
+      0,
+      516.5,
+      255.3,
+      0,
+      0,
+      1
+    ],
+    "d": [
+      0.2624,
+      -0.9531,
+      -0.0054,
+      0.0026,
+      1.1633
+    ]
+  },
+  {
+    "rgb": "rgbd_dataset_freiburg1_desk/rgb/1305031460.927562.png",
+    "depth": "rgbd_dataset_freiburg1_desk/depth/1305031460.943375.png",
+    "timestamp": 1305031460.927562,
+    "depth_timestamp": 1305031460.943375,
+    "sequence": "rgbd_dataset_freiburg1_desk",
+    "meters_per_unit": 0.0002,
+    "k": [
+      517.3,
+      0,
+      318.6,
+      0,
+      516.5,
+      255.3,
+      0,
+      0,
+      1
+    ],
+    "d": [
+      0.2624,
+      -0.9531,
+      -0.0054,
+      0.0026,
+      1.1633
+    ]
+  },
+  {
+    "rgb": "rgbd_dataset_freiburg1_desk/rgb/1305031460.959649.png",
+    "depth": "rgbd_dataset_freiburg1_desk/depth/1305031460.979083.png",
+    "timestamp": 1305031460.959649,
+    "depth_timestamp": 1305031460.979083,
+    "sequence": "rgbd_dataset_freiburg1_desk",
+    "meters_per_unit": 0.0002,
+    "k": [
+      517.3,
+      0,
+      318.6,
+      0,
+      516.5,
+      255.3,
+      0,
+      0,
+      1
+    ],
+    "d": [
+      0.2624,
+      -0.9531,
+      -0.0054,
+      0.0026,
+      1.1633
+    ]
+  },
+  {
+    "rgb": "rgbd_dataset_freiburg1_desk/rgb/1305031460.991668.png",
+    "depth": "rgbd_dataset_freiburg1_desk/depth/1305031461.011290.png",
+    "timestamp": 1305031460.991668,
+    "depth_timestamp": 1305031461.01129,
+    "sequence": "rgbd_dataset_freiburg1_desk",
+    "meters_per_unit": 0.0002,
+    "k": [
+      517.3,
+      0,
+      318.6,
+      0,
+      516.5,
+      255.3,
+      0,
+      0,
+      1
+    ],
+    "d": [
+      0.2624,
+      -0.9531,
+      -0.0054,
+      0.0026,
+      1.1633
+    ]
+  },
+  {
+    "rgb": "rgbd_dataset_freiburg1_desk/rgb/1305031461.027620.png",
+    "depth": "rgbd_dataset_freiburg1_desk/depth/1305031461.043398.png",
+    "timestamp": 1305031461.02762,
+    "depth_timestamp": 1305031461.043398,
+    "sequence": "rgbd_dataset_freiburg1_desk",
+    "meters_per_unit": 0.0002,
+    "k": [
+      517.3,
+      0,
+      318.6,
+      0,
+      516.5,
+      255.3,
+      0,
+      0,
+      1
+    ],
+    "d": [
+      0.2624,
+      -0.9531,
+      -0.0054,
+      0.0026,
+      1.1633
+    ]
+  },
+  {
+    "rgb": "rgbd_dataset_freiburg1_desk/rgb/1305031461.059662.png",
+    "depth": "rgbd_dataset_freiburg1_desk/depth/1305031461.079602.png",
+    "timestamp": 1305031461.059662,
+    "depth_timestamp": 1305031461.079602,
+    "sequence": "rgbd_dataset_freiburg1_desk",
+    "meters_per_unit": 0.0002,
+    "k": [
+      517.3,
+      0,
+      318.6,
+      0,
+      516.5,
+      255.3,
+      0,
+      0,
+      1
+    ],
+    "d": [
+      0.2624,
+      -0.9531,
+      -0.0054,
+      0.0026,
+      1.1633
+    ]
+  },
+  {
+    "rgb": "rgbd_dataset_freiburg1_desk/rgb/1305031461.127586.png",
+    "depth": "rgbd_dataset_freiburg1_desk/depth/1305031461.111961.png",
+    "timestamp": 1305031461.127586,
+    "depth_timestamp": 1305031461.111961,
+    "sequence": "rgbd_dataset_freiburg1_desk",
+    "meters_per_unit": 0.0002,
+    "k": [
+      517.3,
+      0,
+      318.6,
+      0,
+      516.5,
+      255.3,
+      0,
+      0,
+      1
+    ],
+    "d": [
+      0.2624,
+      -0.9531,
+      -0.0054,
+      0.0026,
+      1.1633
+    ]
+  },
+  {
+    "rgb": "rgbd_dataset_freiburg1_desk/rgb/1305031461.159720.png",
+    "depth": "rgbd_dataset_freiburg1_desk/depth/1305031461.144098.png",
+    "timestamp": 1305031461.15972,
+    "depth_timestamp": 1305031461.144098,
+    "sequence": "rgbd_dataset_freiburg1_desk",
+    "meters_per_unit": 0.0002,
+    "k": [
+      517.3,
+      0,
+      318.6,
+      0,
+      516.5,
+      255.3,
+      0,
+      0,
+      1
+    ],
+    "d": [
+      0.2624,
+      -0.9531,
+      -0.0054,
+      0.0026,
+      1.1633
+    ]
+  },
+  {
+    "rgb": "rgbd_dataset_freiburg1_desk/rgb/1305031461.192013.png",
+    "depth": "rgbd_dataset_freiburg1_desk/depth/1305031461.179883.png",
+    "timestamp": 1305031461.192013,
+    "depth_timestamp": 1305031461.179883,
+    "sequence": "rgbd_dataset_freiburg1_desk",
+    "meters_per_unit": 0.0002,
+    "k": [
+      517.3,
+      0,
+      318.6,
+      0,
+      516.5,
+      255.3,
+      0,
+      0,
+      1
+    ],
+    "d": [
+      0.2624,
+      -0.9531,
+      -0.0054,
+      0.0026,
+      1.1633
+    ]
+  },
+  {
+    "rgb": "rgbd_dataset_freiburg1_desk/rgb/1305031461.227607.png",
+    "depth": "rgbd_dataset_freiburg1_desk/depth/1305031461.211180.png",
+    "timestamp": 1305031461.227607,
+    "depth_timestamp": 1305031461.21118,
+    "sequence": "rgbd_dataset_freiburg1_desk",
+    "meters_per_unit": 0.0002,
+    "k": [
+      517.3,
+      0,
+      318.6,
+      0,
+      516.5,
+      255.3,
+      0,
+      0,
+      1
+    ],
+    "d": [
+      0.2624,
+      -0.9531,
+      -0.0054,
+      0.0026,
+      1.1633
+    ]
+  },
+  {
+    "rgb": "rgbd_dataset_freiburg1_desk/rgb/1305031461.259642.png",
+    "depth": "rgbd_dataset_freiburg1_desk/depth/1305031461.246864.png",
+    "timestamp": 1305031461.259642,
+    "depth_timestamp": 1305031461.246864,
+    "sequence": "rgbd_dataset_freiburg1_desk",
+    "meters_per_unit": 0.0002,
+    "k": [
+      517.3,
+      0,
+      318.6,
+      0,
+      516.5,
+      255.3,
+      0,
+      0,
+      1
+    ],
+    "d": [
+      0.2624,
+      -0.9531,
+      -0.0054,
+      0.0026,
+      1.1633
+    ]
+  },
+  {
+    "rgb": "rgbd_dataset_freiburg1_desk/rgb/1305031461.291656.png",
+    "depth": "rgbd_dataset_freiburg1_desk/depth/1305031461.278888.png",
+    "timestamp": 1305031461.291656,
+    "depth_timestamp": 1305031461.278888,
+    "sequence": "rgbd_dataset_freiburg1_desk",
+    "meters_per_unit": 0.0002,
+    "k": [
+      517.3,
+      0,
+      318.6,
+      0,
+      516.5,
+      255.3,
+      0,
+      0,
+      1
+    ],
+    "d": [
+      0.2624,
+      -0.9531,
+      -0.0054,
+      0.0026,
+      1.1633
+    ]
+  },
+  {
+    "rgb": "rgbd_dataset_freiburg1_desk/rgb/1305031461.327751.png",
+    "depth": "rgbd_dataset_freiburg1_desk/depth/1305031461.311240.png",
+    "timestamp": 1305031461.327751,
+    "depth_timestamp": 1305031461.31124,
+    "sequence": "rgbd_dataset_freiburg1_desk",
+    "meters_per_unit": 0.0002,
+    "k": [
+      517.3,
+      0,
+      318.6,
+      0,
+      516.5,
+      255.3,
+      0,
+      0,
+      1
+    ],
+    "d": [
+      0.2624,
+      -0.9531,
+      -0.0054,
+      0.0026,
+      1.1633
+    ]
+  },
+  {
+    "rgb": "rgbd_dataset_freiburg1_desk/rgb/1305031461.359709.png",
+    "depth": "rgbd_dataset_freiburg1_desk/depth/1305031461.346875.png",
+    "timestamp": 1305031461.359709,
+    "depth_timestamp": 1305031461.346875,
+    "sequence": "rgbd_dataset_freiburg1_desk",
+    "meters_per_unit": 0.0002,
+    "k": [
+      517.3,
+      0,
+      318.6,
+      0,
+      516.5,
+      255.3,
+      0,
+      0,
+      1
+    ],
+    "d": [
+      0.2624,
+      -0.9531,
+      -0.0054,
+      0.0026,
+      1.1633
+    ]
+  },
+  {
+    "rgb": "rgbd_dataset_freiburg1_desk/rgb/1305031461.391708.png",
+    "depth": "rgbd_dataset_freiburg1_desk/depth/1305031461.378850.png",
+    "timestamp": 1305031461.391708,
+    "depth_timestamp": 1305031461.37885,
+    "sequence": "rgbd_dataset_freiburg1_desk",
+    "meters_per_unit": 0.0002,
+    "k": [
+      517.3,
+      0,
+      318.6,
+      0,
+      516.5,
+      255.3,
+      0,
+      0,
+      1
+    ],
+    "d": [
+      0.2624,
+      -0.9531,
+      -0.0054,
+      0.0026,
+      1.1633
+    ]
+  },
+  {
+    "rgb": "rgbd_dataset_freiburg1_desk/rgb/1305031461.427624.png",
+    "depth": "rgbd_dataset_freiburg1_desk/depth/1305031461.411130.png",
+    "timestamp": 1305031461.427624,
+    "depth_timestamp": 1305031461.41113,
+    "sequence": "rgbd_dataset_freiburg1_desk",
+    "meters_per_unit": 0.0002,
+    "k": [
+      517.3,
+      0,
+      318.6,
+      0,
+      516.5,
+      255.3,
+      0,
+      0,
+      1
+    ],
+    "d": [
+      0.2624,
+      -0.9531,
+      -0.0054,
+      0.0026,
+      1.1633
+    ]
+  },
+  {
+    "rgb": "rgbd_dataset_freiburg1_desk/rgb/1305031461.459781.png",
+    "depth": "rgbd_dataset_freiburg1_desk/depth/1305031461.447015.png",
+    "timestamp": 1305031461.459781,
+    "depth_timestamp": 1305031461.447015,
+    "sequence": "rgbd_dataset_freiburg1_desk",
+    "meters_per_unit": 0.0002,
+    "k": [
+      517.3,
+      0,
+      318.6,
+      0,
+      516.5,
+      255.3,
+      0,
+      0,
+      1
+    ],
+    "d": [
+      0.2624,
+      -0.9531,
+      -0.0054,
+      0.0026,
+      1.1633
+    ]
+  },
+  {
+    "rgb": "rgbd_dataset_freiburg1_desk/rgb/1305031461.491677.png",
+    "depth": "rgbd_dataset_freiburg1_desk/depth/1305031461.478901.png",
+    "timestamp": 1305031461.491677,
+    "depth_timestamp": 1305031461.478901,
+    "sequence": "rgbd_dataset_freiburg1_desk",
+    "meters_per_unit": 0.0002,
+    "k": [
+      517.3,
+      0,
+      318.6,
+      0,
+      516.5,
+      255.3,
+      0,
+      0,
+      1
+    ],
+    "d": [
+      0.2624,
+      -0.9531,
+      -0.0054,
+      0.0026,
+      1.1633
+    ]
+  },
+  {
+    "rgb": "rgbd_dataset_freiburg1_desk/rgb/1305031461.527705.png",
+    "depth": "rgbd_dataset_freiburg1_desk/depth/1305031461.512120.png",
+    "timestamp": 1305031461.527705,
+    "depth_timestamp": 1305031461.51212,
+    "sequence": "rgbd_dataset_freiburg1_desk",
+    "meters_per_unit": 0.0002,
+    "k": [
+      517.3,
+      0,
+      318.6,
+      0,
+      516.5,
+      255.3,
+      0,
+      0,
+      1
+    ],
+    "d": [
+      0.2624,
+      -0.9531,
+      -0.0054,
+      0.0026,
+      1.1633
+    ]
+  },
+  {
+    "rgb": "rgbd_dataset_freiburg1_desk/rgb/1305031461.559677.png",
+    "depth": "rgbd_dataset_freiburg1_desk/depth/1305031461.547338.png",
+    "timestamp": 1305031461.559677,
+    "depth_timestamp": 1305031461.547338,
+    "sequence": "rgbd_dataset_freiburg1_desk",
+    "meters_per_unit": 0.0002,
+    "k": [
+      517.3,
+      0,
+      318.6,
+      0,
+      516.5,
+      255.3,
+      0,
+      0,
+      1
+    ],
+    "d": [
+      0.2624,
+      -0.9531,
+      -0.0054,
+      0.0026,
+      1.1633
+    ]
+  },
+  {
+    "rgb": "rgbd_dataset_freiburg1_desk/rgb/1305031461.591690.png",
+    "depth": "rgbd_dataset_freiburg1_desk/depth/1305031461.578847.png",
+    "timestamp": 1305031461.59169,
+    "depth_timestamp": 1305031461.578847,
+    "sequence": "rgbd_dataset_freiburg1_desk",
+    "meters_per_unit": 0.0002,
+    "k": [
+      517.3,
+      0,
+      318.6,
+      0,
+      516.5,
+      255.3,
+      0,
+      0,
+      1
+    ],
+    "d": [
+      0.2624,
+      -0.9531,
+      -0.0054,
+      0.0026,
+      1.1633
+    ]
+  },
+  {
+    "rgb": "rgbd_dataset_freiburg1_desk/rgb/1305031461.627541.png",
+    "depth": "rgbd_dataset_freiburg1_desk/depth/1305031461.609662.png",
+    "timestamp": 1305031461.627541,
+    "depth_timestamp": 1305031461.609662,
+    "sequence": "rgbd_dataset_freiburg1_desk",
+    "meters_per_unit": 0.0002,
+    "k": [
+      517.3,
+      0,
+      318.6,
+      0,
+      516.5,
+      255.3,
+      0,
+      0,
+      1
+    ],
+    "d": [
+      0.2624,
+      -0.9531,
+      -0.0054,
+      0.0026,
+      1.1633
+    ]
+  },
+  {
+    "rgb": "rgbd_dataset_freiburg1_desk/rgb/1305031461.659622.png",
+    "depth": "rgbd_dataset_freiburg1_desk/depth/1305031461.646970.png",
+    "timestamp": 1305031461.659622,
+    "depth_timestamp": 1305031461.64697,
+    "sequence": "rgbd_dataset_freiburg1_desk",
+    "meters_per_unit": 0.0002,
+    "k": [
+      517.3,
+      0,
+      318.6,
+      0,
+      516.5,
+      255.3,
+      0,
+      0,
+      1
+    ],
+    "d": [
+      0.2624,
+      -0.9531,
+      -0.0054,
+      0.0026,
+      1.1633
+    ]
+  },
+  {
+    "rgb": "rgbd_dataset_freiburg1_desk/rgb/1305031461.691563.png",
+    "depth": "rgbd_dataset_freiburg1_desk/depth/1305031461.676203.png",
+    "timestamp": 1305031461.691563,
+    "depth_timestamp": 1305031461.676203,
+    "sequence": "rgbd_dataset_freiburg1_desk",
+    "meters_per_unit": 0.0002,
+    "k": [
+      517.3,
+      0,
+      318.6,
+      0,
+      516.5,
+      255.3,
+      0,
+      0,
+      1
+    ],
+    "d": [
+      0.2624,
+      -0.9531,
+      -0.0054,
+      0.0026,
+      1.1633
+    ]
+  },
+  {
+    "rgb": "rgbd_dataset_freiburg1_desk/rgb/1305031461.727602.png",
+    "depth": "rgbd_dataset_freiburg1_desk/depth/1305031461.711212.png",
+    "timestamp": 1305031461.727602,
+    "depth_timestamp": 1305031461.711212,
+    "sequence": "rgbd_dataset_freiburg1_desk",
+    "meters_per_unit": 0.0002,
+    "k": [
+      517.3,
+      0,
+      318.6,
+      0,
+      516.5,
+      255.3,
+      0,
+      0,
+      1
+    ],
+    "d": [
+      0.2624,
+      -0.9531,
+      -0.0054,
+      0.0026,
+      1.1633
+    ]
+  },
+  {
+    "rgb": "rgbd_dataset_freiburg1_desk/rgb/1305031461.759684.png",
+    "depth": "rgbd_dataset_freiburg1_desk/depth/1305031461.746919.png",
+    "timestamp": 1305031461.759684,
+    "depth_timestamp": 1305031461.746919,
+    "sequence": "rgbd_dataset_freiburg1_desk",
+    "meters_per_unit": 0.0002,
+    "k": [
+      517.3,
+      0,
+      318.6,
+      0,
+      516.5,
+      255.3,
+      0,
+      0,
+      1
+    ],
+    "d": [
+      0.2624,
+      -0.9531,
+      -0.0054,
+      0.0026,
+      1.1633
+    ]
+  },
+  {
+    "rgb": "rgbd_dataset_freiburg1_desk/rgb/1305031461.791612.png",
+    "depth": "rgbd_dataset_freiburg1_desk/depth/1305031461.778616.png",
+    "timestamp": 1305031461.791612,
+    "depth_timestamp": 1305031461.778616,
+    "sequence": "rgbd_dataset_freiburg1_desk",
+    "meters_per_unit": 0.0002,
+    "k": [
+      517.3,
+      0,
+      318.6,
+      0,
+      516.5,
+      255.3,
+      0,
+      0,
+      1
+    ],
+    "d": [
+      0.2624,
+      -0.9531,
+      -0.0054,
+      0.0026,
+      1.1633
+    ]
+  },
+  {
+    "rgb": "rgbd_dataset_freiburg1_desk/rgb/1305031461.827615.png",
+    "depth": "rgbd_dataset_freiburg1_desk/depth/1305031461.811319.png",
+    "timestamp": 1305031461.827615,
+    "depth_timestamp": 1305031461.811319,
+    "sequence": "rgbd_dataset_freiburg1_desk",
+    "meters_per_unit": 0.0002,
+    "k": [
+      517.3,
+      0,
+      318.6,
+      0,
+      516.5,
+      255.3,
+      0,
+      0,
+      1
+    ],
+    "d": [
+      0.2624,
+      -0.9531,
+      -0.0054,
+      0.0026,
+      1.1633
+    ]
+  },
+  {
+    "rgb": "rgbd_dataset_freiburg1_desk/rgb/1305031461.859767.png",
+    "depth": "rgbd_dataset_freiburg1_desk/depth/1305031461.847090.png",
+    "timestamp": 1305031461.859767,
+    "depth_timestamp": 1305031461.84709,
+    "sequence": "rgbd_dataset_freiburg1_desk",
+    "meters_per_unit": 0.0002,
+    "k": [
+      517.3,
+      0,
+      318.6,
+      0,
+      516.5,
+      255.3,
+      0,
+      0,
+      1
+    ],
+    "d": [
+      0.2624,
+      -0.9531,
+      -0.0054,
+      0.0026,
+      1.1633
+    ]
+  },
+  {
+    "rgb": "rgbd_dataset_freiburg1_desk/rgb/1305031461.891723.png",
+    "depth": "rgbd_dataset_freiburg1_desk/depth/1305031461.879162.png",
+    "timestamp": 1305031461.891723,
+    "depth_timestamp": 1305031461.879162,
+    "sequence": "rgbd_dataset_freiburg1_desk",
+    "meters_per_unit": 0.0002,
+    "k": [
+      517.3,
+      0,
+      318.6,
+      0,
+      516.5,
+      255.3,
+      0,
+      0,
+      1
+    ],
+    "d": [
+      0.2624,
+      -0.9531,
+      -0.0054,
+      0.0026,
+      1.1633
+    ]
+  },
+  {
+    "rgb": "rgbd_dataset_freiburg1_desk/rgb/1305031461.927758.png",
+    "depth": "rgbd_dataset_freiburg1_desk/depth/1305031461.911121.png",
+    "timestamp": 1305031461.927758,
+    "depth_timestamp": 1305031461.911121,
+    "sequence": "rgbd_dataset_freiburg1_desk",
+    "meters_per_unit": 0.0002,
+    "k": [
+      517.3,
+      0,
+      318.6,
+      0,
+      516.5,
+      255.3,
+      0,
+      0,
+      1
+    ],
+    "d": [
+      0.2624,
+      -0.9531,
+      -0.0054,
+      0.0026,
+      1.1633
+    ]
+  },
+  {
+    "rgb": "rgbd_dataset_freiburg1_desk/rgb/1305031461.959703.png",
+    "depth": "rgbd_dataset_freiburg1_desk/depth/1305031461.947264.png",
+    "timestamp": 1305031461.959703,
+    "depth_timestamp": 1305031461.947264,
+    "sequence": "rgbd_dataset_freiburg1_desk",
+    "meters_per_unit": 0.0002,
+    "k": [
+      517.3,
+      0,
+      318.6,
+      0,
+      516.5,
+      255.3,
+      0,
+      0,
+      1
+    ],
+    "d": [
+      0.2624,
+      -0.9531,
+      -0.0054,
+      0.0026,
+      1.1633
+    ]
+  },
+  {
+    "rgb": "rgbd_dataset_freiburg1_desk/rgb/1305031461.991590.png",
+    "depth": "rgbd_dataset_freiburg1_desk/depth/1305031461.979223.png",
+    "timestamp": 1305031461.99159,
+    "depth_timestamp": 1305031461.979223,
+    "sequence": "rgbd_dataset_freiburg1_desk",
+    "meters_per_unit": 0.0002,
+    "k": [
+      517.3,
+      0,
+      318.6,
+      0,
+      516.5,
+      255.3,
+      0,
+      0,
+      1
+    ],
+    "d": [
+      0.2624,
+      -0.9531,
+      -0.0054,
+      0.0026,
+      1.1633
+    ]
+  },
+  {
+    "rgb": "rgbd_dataset_freiburg1_desk/rgb/1305031462.027675.png",
+    "depth": "rgbd_dataset_freiburg1_desk/depth/1305031462.011791.png",
+    "timestamp": 1305031462.027675,
+    "depth_timestamp": 1305031462.011791,
+    "sequence": "rgbd_dataset_freiburg1_desk",
+    "meters_per_unit": 0.0002,
+    "k": [
+      517.3,
+      0,
+      318.6,
+      0,
+      516.5,
+      255.3,
+      0,
+      0,
+      1
+    ],
+    "d": [
+      0.2624,
+      -0.9531,
+      -0.0054,
+      0.0026,
+      1.1633
+    ]
+  },
+  {
+    "rgb": "rgbd_dataset_freiburg1_desk/rgb/1305031462.059837.png",
+    "depth": "rgbd_dataset_freiburg1_desk/depth/1305031462.047463.png",
+    "timestamp": 1305031462.059837,
+    "depth_timestamp": 1305031462.047463,
+    "sequence": "rgbd_dataset_freiburg1_desk",
+    "meters_per_unit": 0.0002,
+    "k": [
+      517.3,
+      0,
+      318.6,
+      0,
+      516.5,
+      255.3,
+      0,
+      0,
+      1
+    ],
+    "d": [
+      0.2624,
+      -0.9531,
+      -0.0054,
+      0.0026,
+      1.1633
+    ]
+  },
+  {
+    "rgb": "rgbd_dataset_freiburg1_desk/rgb/1305031462.091777.png",
+    "depth": "rgbd_dataset_freiburg1_desk/depth/1305031462.079285.png",
+    "timestamp": 1305031462.091777,
+    "depth_timestamp": 1305031462.079285,
+    "sequence": "rgbd_dataset_freiburg1_desk",
+    "meters_per_unit": 0.0002,
+    "k": [
+      517.3,
+      0,
+      318.6,
+      0,
+      516.5,
+      255.3,
+      0,
+      0,
+      1
+    ],
+    "d": [
+      0.2624,
+      -0.9531,
+      -0.0054,
+      0.0026,
+      1.1633
+    ]
+  },
+  {
+    "rgb": "rgbd_dataset_freiburg1_desk/rgb/1305031462.127739.png",
+    "depth": "rgbd_dataset_freiburg1_desk/depth/1305031462.112081.png",
+    "timestamp": 1305031462.127739,
+    "depth_timestamp": 1305031462.112081,
+    "sequence": "rgbd_dataset_freiburg1_desk",
+    "meters_per_unit": 0.0002,
+    "k": [
+      517.3,
+      0,
+      318.6,
+      0,
+      516.5,
+      255.3,
+      0,
+      0,
+      1
+    ],
+    "d": [
+      0.2624,
+      -0.9531,
+      -0.0054,
+      0.0026,
+      1.1633
+    ]
+  },
+  {
+    "rgb": "rgbd_dataset_freiburg1_desk/rgb/1305031462.159646.png",
+    "depth": "rgbd_dataset_freiburg1_desk/depth/1305031462.147634.png",
+    "timestamp": 1305031462.159646,
+    "depth_timestamp": 1305031462.147634,
+    "sequence": "rgbd_dataset_freiburg1_desk",
+    "meters_per_unit": 0.0002,
+    "k": [
+      517.3,
+      0,
+      318.6,
+      0,
+      516.5,
+      255.3,
+      0,
+      0,
+      1
+    ],
+    "d": [
+      0.2624,
+      -0.9531,
+      -0.0054,
+      0.0026,
+      1.1633
+    ]
+  },
+  {
+    "rgb": "rgbd_dataset_freiburg1_desk/rgb/1305031462.191641.png",
+    "depth": "rgbd_dataset_freiburg1_desk/depth/1305031462.179358.png",
+    "timestamp": 1305031462.191641,
+    "depth_timestamp": 1305031462.179358,
+    "sequence": "rgbd_dataset_freiburg1_desk",
+    "meters_per_unit": 0.0002,
+    "k": [
+      517.3,
+      0,
+      318.6,
+      0,
+      516.5,
+      255.3,
+      0,
+      0,
+      1
+    ],
+    "d": [
+      0.2624,
+      -0.9531,
+      -0.0054,
+      0.0026,
+      1.1633
+    ]
+  },
+  {
+    "rgb": "rgbd_dataset_freiburg1_desk/rgb/1305031462.227633.png",
+    "depth": "rgbd_dataset_freiburg1_desk/depth/1305031462.212836.png",
+    "timestamp": 1305031462.227633,
+    "depth_timestamp": 1305031462.212836,
+    "sequence": "rgbd_dataset_freiburg1_desk",
+    "meters_per_unit": 0.0002,
+    "k": [
+      517.3,
+      0,
+      318.6,
+      0,
+      516.5,
+      255.3,
+      0,
+      0,
+      1
+    ],
+    "d": [
+      0.2624,
+      -0.9531,
+      -0.0054,
+      0.0026,
+      1.1633
+    ]
+  },
+  {
+    "rgb": "rgbd_dataset_freiburg1_desk/rgb/1305031462.259765.png",
+    "depth": "rgbd_dataset_freiburg1_desk/depth/1305031462.248986.png",
+    "timestamp": 1305031462.259765,
+    "depth_timestamp": 1305031462.248986,
+    "sequence": "rgbd_dataset_freiburg1_desk",
+    "meters_per_unit": 0.0002,
+    "k": [
+      517.3,
+      0,
+      318.6,
+      0,
+      516.5,
+      255.3,
+      0,
+      0,
+      1
+    ],
+    "d": [
+      0.2624,
+      -0.9531,
+      -0.0054,
+      0.0026,
+      1.1633
+    ]
+  },
+  {
+    "rgb": "rgbd_dataset_freiburg1_desk/rgb/1305031462.291629.png",
+    "depth": "rgbd_dataset_freiburg1_desk/depth/1305031462.280774.png",
+    "timestamp": 1305031462.291629,
+    "depth_timestamp": 1305031462.280774,
+    "sequence": "rgbd_dataset_freiburg1_desk",
+    "meters_per_unit": 0.0002,
+    "k": [
+      517.3,
+      0,
+      318.6,
+      0,
+      516.5,
+      255.3,
+      0,
+      0,
+      1
+    ],
+    "d": [
+      0.2624,
+      -0.9531,
+      -0.0054,
+      0.0026,
+      1.1633
+    ]
+  },
+  {
+    "rgb": "rgbd_dataset_freiburg1_desk/rgb/1305031462.327540.png",
+    "depth": "rgbd_dataset_freiburg1_desk/depth/1305031462.311931.png",
+    "timestamp": 1305031462.32754,
+    "depth_timestamp": 1305031462.311931,
+    "sequence": "rgbd_dataset_freiburg1_desk",
+    "meters_per_unit": 0.0002,
+    "k": [
+      517.3,
+      0,
+      318.6,
+      0,
+      516.5,
+      255.3,
+      0,
+      0,
+      1
+    ],
+    "d": [
+      0.2624,
+      -0.9531,
+      -0.0054,
+      0.0026,
+      1.1633
+    ]
+  },
+  {
+    "rgb": "rgbd_dataset_freiburg1_desk/rgb/1305031462.359732.png",
+    "depth": "rgbd_dataset_freiburg1_desk/depth/1305031462.347816.png",
+    "timestamp": 1305031462.359732,
+    "depth_timestamp": 1305031462.347816,
+    "sequence": "rgbd_dataset_freiburg1_desk",
+    "meters_per_unit": 0.0002,
+    "k": [
+      517.3,
+      0,
+      318.6,
+      0,
+      516.5,
+      255.3,
+      0,
+      0,
+      1
+    ],
+    "d": [
+      0.2624,
+      -0.9531,
+      -0.0054,
+      0.0026,
+      1.1633
+    ]
+  },
+  {
+    "rgb": "rgbd_dataset_freiburg1_desk/rgb/1305031462.391695.png",
+    "depth": "rgbd_dataset_freiburg1_desk/depth/1305031462.379950.png",
+    "timestamp": 1305031462.391695,
+    "depth_timestamp": 1305031462.37995,
+    "sequence": "rgbd_dataset_freiburg1_desk",
+    "meters_per_unit": 0.0002,
+    "k": [
+      517.3,
+      0,
+      318.6,
+      0,
+      516.5,
+      255.3,
+      0,
+      0,
+      1
+    ],
+    "d": [
+      0.2624,
+      -0.9531,
+      -0.0054,
+      0.0026,
+      1.1633
+    ]
+  },
+  {
+    "rgb": "rgbd_dataset_freiburg1_desk/rgb/1305031462.427635.png",
+    "depth": "rgbd_dataset_freiburg1_desk/depth/1305031462.413016.png",
+    "timestamp": 1305031462.427635,
+    "depth_timestamp": 1305031462.413016,
+    "sequence": "rgbd_dataset_freiburg1_desk",
+    "meters_per_unit": 0.0002,
+    "k": [
+      517.3,
+      0,
+      318.6,
+      0,
+      516.5,
+      255.3,
+      0,
+      0,
+      1
+    ],
+    "d": [
+      0.2624,
+      -0.9531,
+      -0.0054,
+      0.0026,
+      1.1633
+    ]
+  },
+  {
+    "rgb": "rgbd_dataset_freiburg1_desk/rgb/1305031462.459897.png",
+    "depth": "rgbd_dataset_freiburg1_desk/depth/1305031462.448295.png",
+    "timestamp": 1305031462.459897,
+    "depth_timestamp": 1305031462.448295,
+    "sequence": "rgbd_dataset_freiburg1_desk",
+    "meters_per_unit": 0.0002,
+    "k": [
+      517.3,
+      0,
+      318.6,
+      0,
+      516.5,
+      255.3,
+      0,
+      0,
+      1
+    ],
+    "d": [
+      0.2624,
+      -0.9531,
+      -0.0054,
+      0.0026,
+      1.1633
+    ]
+  },
+  {
+    "rgb": "rgbd_dataset_freiburg1_desk/rgb/1305031462.492008.png",
+    "depth": "rgbd_dataset_freiburg1_desk/depth/1305031462.480843.png",
+    "timestamp": 1305031462.492008,
+    "depth_timestamp": 1305031462.480843,
+    "sequence": "rgbd_dataset_freiburg1_desk",
+    "meters_per_unit": 0.0002,
+    "k": [
+      517.3,
+      0,
+      318.6,
+      0,
+      516.5,
+      255.3,
+      0,
+      0,
+      1
+    ],
+    "d": [
+      0.2624,
+      -0.9531,
+      -0.0054,
+      0.0026,
+      1.1633
+    ]
+  },
+  {
+    "rgb": "rgbd_dataset_freiburg1_desk/rgb/1305031462.527670.png",
+    "depth": "rgbd_dataset_freiburg1_desk/depth/1305031462.517041.png",
+    "timestamp": 1305031462.52767,
+    "depth_timestamp": 1305031462.517041,
+    "sequence": "rgbd_dataset_freiburg1_desk",
+    "meters_per_unit": 0.0002,
+    "k": [
+      517.3,
+      0,
+      318.6,
+      0,
+      516.5,
+      255.3,
+      0,
+      0,
+      1
+    ],
+    "d": [
+      0.2624,
+      -0.9531,
+      -0.0054,
+      0.0026,
+      1.1633
+    ]
+  },
+  {
+    "rgb": "rgbd_dataset_freiburg1_desk/rgb/1305031462.559862.png",
+    "depth": "rgbd_dataset_freiburg1_desk/depth/1305031462.548959.png",
+    "timestamp": 1305031462.559862,
+    "depth_timestamp": 1305031462.548959,
+    "sequence": "rgbd_dataset_freiburg1_desk",
+    "meters_per_unit": 0.0002,
+    "k": [
+      517.3,
+      0,
+      318.6,
+      0,
+      516.5,
+      255.3,
+      0,
+      0,
+      1
+    ],
+    "d": [
+      0.2624,
+      -0.9531,
+      -0.0054,
+      0.0026,
+      1.1633
+    ]
+  },
+  {
+    "rgb": "rgbd_dataset_freiburg1_desk/rgb/1305031462.591862.png",
+    "depth": "rgbd_dataset_freiburg1_desk/depth/1305031462.581088.png",
+    "timestamp": 1305031462.591862,
+    "depth_timestamp": 1305031462.581088,
+    "sequence": "rgbd_dataset_freiburg1_desk",
+    "meters_per_unit": 0.0002,
+    "k": [
+      517.3,
+      0,
+      318.6,
+      0,
+      516.5,
+      255.3,
+      0,
+      0,
+      1
+    ],
+    "d": [
+      0.2624,
+      -0.9531,
+      -0.0054,
+      0.0026,
+      1.1633
+    ]
+  },
+  {
+    "rgb": "rgbd_dataset_freiburg1_desk/rgb/1305031462.627851.png",
+    "depth": "rgbd_dataset_freiburg1_desk/depth/1305031462.617123.png",
+    "timestamp": 1305031462.627851,
+    "depth_timestamp": 1305031462.617123,
+    "sequence": "rgbd_dataset_freiburg1_desk",
+    "meters_per_unit": 0.0002,
+    "k": [
+      517.3,
+      0,
+      318.6,
+      0,
+      516.5,
+      255.3,
+      0,
+      0,
+      1
+    ],
+    "d": [
+      0.2624,
+      -0.9531,
+      -0.0054,
+      0.0026,
+      1.1633
+    ]
+  },
+  {
+    "rgb": "rgbd_dataset_freiburg1_desk/rgb/1305031462.659660.png",
+    "depth": "rgbd_dataset_freiburg1_desk/depth/1305031462.648708.png",
+    "timestamp": 1305031462.65966,
+    "depth_timestamp": 1305031462.648708,
+    "sequence": "rgbd_dataset_freiburg1_desk",
+    "meters_per_unit": 0.0002,
+    "k": [
+      517.3,
+      0,
+      318.6,
+      0,
+      516.5,
+      255.3,
+      0,
+      0,
+      1
+    ],
+    "d": [
+      0.2624,
+      -0.9531,
+      -0.0054,
+      0.0026,
+      1.1633
+    ]
+  },
+  {
+    "rgb": "rgbd_dataset_freiburg1_desk/rgb/1305031462.692548.png",
+    "depth": "rgbd_dataset_freiburg1_desk/depth/1305031462.680788.png",
+    "timestamp": 1305031462.692548,
+    "depth_timestamp": 1305031462.680788,
+    "sequence": "rgbd_dataset_freiburg1_desk",
+    "meters_per_unit": 0.0002,
+    "k": [
+      517.3,
+      0,
+      318.6,
+      0,
+      516.5,
+      255.3,
+      0,
+      0,
+      1
+    ],
+    "d": [
+      0.2624,
+      -0.9531,
+      -0.0054,
+      0.0026,
+      1.1633
+    ]
+  },
+  {
+    "rgb": "rgbd_dataset_freiburg1_desk/rgb/1305031462.727652.png",
+    "depth": "rgbd_dataset_freiburg1_desk/depth/1305031462.716812.png",
+    "timestamp": 1305031462.727652,
+    "depth_timestamp": 1305031462.716812,
+    "sequence": "rgbd_dataset_freiburg1_desk",
+    "meters_per_unit": 0.0002,
+    "k": [
+      517.3,
+      0,
+      318.6,
+      0,
+      516.5,
+      255.3,
+      0,
+      0,
+      1
+    ],
+    "d": [
+      0.2624,
+      -0.9531,
+      -0.0054,
+      0.0026,
+      1.1633
+    ]
+  },
+  {
+    "rgb": "rgbd_dataset_freiburg1_desk/rgb/1305031462.759782.png",
+    "depth": "rgbd_dataset_freiburg1_desk/depth/1305031462.748732.png",
+    "timestamp": 1305031462.759782,
+    "depth_timestamp": 1305031462.748732,
+    "sequence": "rgbd_dataset_freiburg1_desk",
+    "meters_per_unit": 0.0002,
+    "k": [
+      517.3,
+      0,
+      318.6,
+      0,
+      516.5,
+      255.3,
+      0,
+      0,
+      1
+    ],
+    "d": [
+      0.2624,
+      -0.9531,
+      -0.0054,
+      0.0026,
+      1.1633
+    ]
+  },
+  {
+    "rgb": "rgbd_dataset_freiburg1_desk/rgb/1305031462.791943.png",
+    "depth": "rgbd_dataset_freiburg1_desk/depth/1305031462.780885.png",
+    "timestamp": 1305031462.791943,
+    "depth_timestamp": 1305031462.780885,
+    "sequence": "rgbd_dataset_freiburg1_desk",
+    "meters_per_unit": 0.0002,
+    "k": [
+      517.3,
+      0,
+      318.6,
+      0,
+      516.5,
+      255.3,
+      0,
+      0,
+      1
+    ],
+    "d": [
+      0.2624,
+      -0.9531,
+      -0.0054,
+      0.0026,
+      1.1633
+    ]
+  },
+  {
+    "rgb": "rgbd_dataset_freiburg1_desk/rgb/1305031462.827816.png",
+    "depth": "rgbd_dataset_freiburg1_desk/depth/1305031462.816821.png",
+    "timestamp": 1305031462.827816,
+    "depth_timestamp": 1305031462.816821,
+    "sequence": "rgbd_dataset_freiburg1_desk",
+    "meters_per_unit": 0.0002,
+    "k": [
+      517.3,
+      0,
+      318.6,
+      0,
+      516.5,
+      255.3,
+      0,
+      0,
+      1
+    ],
+    "d": [
+      0.2624,
+      -0.9531,
+      -0.0054,
+      0.0026,
+      1.1633
+    ]
+  },
+  {
+    "rgb": "rgbd_dataset_freiburg1_desk/rgb/1305031462.859782.png",
+    "depth": "rgbd_dataset_freiburg1_desk/depth/1305031462.848525.png",
+    "timestamp": 1305031462.859782,
+    "depth_timestamp": 1305031462.848525,
+    "sequence": "rgbd_dataset_freiburg1_desk",
+    "meters_per_unit": 0.0002,
+    "k": [
+      517.3,
+      0,
+      318.6,
+      0,
+      516.5,
+      255.3,
+      0,
+      0,
+      1
+    ],
+    "d": [
+      0.2624,
+      -0.9531,
+      -0.0054,
+      0.0026,
+      1.1633
+    ]
+  },
+  {
+    "rgb": "rgbd_dataset_freiburg1_desk/rgb/1305031462.891847.png",
+    "depth": "rgbd_dataset_freiburg1_desk/depth/1305031462.880471.png",
+    "timestamp": 1305031462.891847,
+    "depth_timestamp": 1305031462.880471,
+    "sequence": "rgbd_dataset_freiburg1_desk",
+    "meters_per_unit": 0.0002,
+    "k": [
+      517.3,
+      0,
+      318.6,
+      0,
+      516.5,
+      255.3,
+      0,
+      0,
+      1
+    ],
+    "d": [
+      0.2624,
+      -0.9531,
+      -0.0054,
+      0.0026,
+      1.1633
+    ]
+  },
+  {
+    "rgb": "rgbd_dataset_freiburg1_desk/rgb/1305031462.927607.png",
+    "depth": "rgbd_dataset_freiburg1_desk/depth/1305031462.916800.png",
+    "timestamp": 1305031462.927607,
+    "depth_timestamp": 1305031462.9168,
+    "sequence": "rgbd_dataset_freiburg1_desk",
+    "meters_per_unit": 0.0002,
+    "k": [
+      517.3,
+      0,
+      318.6,
+      0,
+      516.5,
+      255.3,
+      0,
+      0,
+      1
+    ],
+    "d": [
+      0.2624,
+      -0.9531,
+      -0.0054,
+      0.0026,
+      1.1633
+    ]
+  },
+  {
+    "rgb": "rgbd_dataset_freiburg1_desk/rgb/1305031462.959676.png",
+    "depth": "rgbd_dataset_freiburg1_desk/depth/1305031462.947939.png",
+    "timestamp": 1305031462.959676,
+    "depth_timestamp": 1305031462.947939,
+    "sequence": "rgbd_dataset_freiburg1_desk",
+    "meters_per_unit": 0.0002,
+    "k": [
+      517.3,
+      0,
+      318.6,
+      0,
+      516.5,
+      255.3,
+      0,
+      0,
+      1
+    ],
+    "d": [
+      0.2624,
+      -0.9531,
+      -0.0054,
+      0.0026,
+      1.1633
+    ]
+  },
+  {
+    "rgb": "rgbd_dataset_freiburg1_desk/rgb/1305031462.995550.png",
+    "depth": "rgbd_dataset_freiburg1_desk/depth/1305031462.979943.png",
+    "timestamp": 1305031462.99555,
+    "depth_timestamp": 1305031462.979943,
+    "sequence": "rgbd_dataset_freiburg1_desk",
+    "meters_per_unit": 0.0002,
+    "k": [
+      517.3,
+      0,
+      318.6,
+      0,
+      516.5,
+      255.3,
+      0,
+      0,
+      1
+    ],
+    "d": [
+      0.2624,
+      -0.9531,
+      -0.0054,
+      0.0026,
+      1.1633
+    ]
+  },
+  {
+    "rgb": "rgbd_dataset_freiburg1_desk/rgb/1305031463.027667.png",
+    "depth": "rgbd_dataset_freiburg1_desk/depth/1305031463.016121.png",
+    "timestamp": 1305031463.027667,
+    "depth_timestamp": 1305031463.016121,
+    "sequence": "rgbd_dataset_freiburg1_desk",
+    "meters_per_unit": 0.0002,
+    "k": [
+      517.3,
+      0,
+      318.6,
+      0,
+      516.5,
+      255.3,
+      0,
+      0,
+      1
+    ],
+    "d": [
+      0.2624,
+      -0.9531,
+      -0.0054,
+      0.0026,
+      1.1633
+    ]
+  },
+  {
+    "rgb": "rgbd_dataset_freiburg1_desk/rgb/1305031463.059810.png",
+    "depth": "rgbd_dataset_freiburg1_desk/depth/1305031463.050783.png",
+    "timestamp": 1305031463.05981,
+    "depth_timestamp": 1305031463.050783,
+    "sequence": "rgbd_dataset_freiburg1_desk",
+    "meters_per_unit": 0.0002,
+    "k": [
+      517.3,
+      0,
+      318.6,
+      0,
+      516.5,
+      255.3,
+      0,
+      0,
+      1
+    ],
+    "d": [
+      0.2624,
+      -0.9531,
+      -0.0054,
+      0.0026,
+      1.1633
+    ]
+  },
+  {
+    "rgb": "rgbd_dataset_freiburg1_desk/rgb/1305031463.095809.png",
+    "depth": "rgbd_dataset_freiburg1_desk/depth/1305031463.076870.png",
+    "timestamp": 1305031463.095809,
+    "depth_timestamp": 1305031463.07687,
+    "sequence": "rgbd_dataset_freiburg1_desk",
+    "meters_per_unit": 0.0002,
+    "k": [
+      517.3,
+      0,
+      318.6,
+      0,
+      516.5,
+      255.3,
+      0,
+      0,
+      1
+    ],
+    "d": [
+      0.2624,
+      -0.9531,
+      -0.0054,
+      0.0026,
+      1.1633
+    ]
+  },
+  {
+    "rgb": "rgbd_dataset_freiburg1_desk/rgb/1305031463.127550.png",
+    "depth": "rgbd_dataset_freiburg1_desk/depth/1305031463.116806.png",
+    "timestamp": 1305031463.12755,
+    "depth_timestamp": 1305031463.116806,
+    "sequence": "rgbd_dataset_freiburg1_desk",
+    "meters_per_unit": 0.0002,
+    "k": [
+      517.3,
+      0,
+      318.6,
+      0,
+      516.5,
+      255.3,
+      0,
+      0,
+      1
+    ],
+    "d": [
+      0.2624,
+      -0.9531,
+      -0.0054,
+      0.0026,
+      1.1633
+    ]
+  },
+  {
+    "rgb": "rgbd_dataset_freiburg1_desk/rgb/1305031463.159787.png",
+    "depth": "rgbd_dataset_freiburg1_desk/depth/1305031463.148565.png",
+    "timestamp": 1305031463.159787,
+    "depth_timestamp": 1305031463.148565,
+    "sequence": "rgbd_dataset_freiburg1_desk",
+    "meters_per_unit": 0.0002,
+    "k": [
+      517.3,
+      0,
+      318.6,
+      0,
+      516.5,
+      255.3,
+      0,
+      0,
+      1
+    ],
+    "d": [
+      0.2624,
+      -0.9531,
+      -0.0054,
+      0.0026,
+      1.1633
+    ]
+  },
+  {
+    "rgb": "rgbd_dataset_freiburg1_desk/rgb/1305031463.195657.png",
+    "depth": "rgbd_dataset_freiburg1_desk/depth/1305031463.180505.png",
+    "timestamp": 1305031463.195657,
+    "depth_timestamp": 1305031463.180505,
+    "sequence": "rgbd_dataset_freiburg1_desk",
+    "meters_per_unit": 0.0002,
+    "k": [
+      517.3,
+      0,
+      318.6,
+      0,
+      516.5,
+      255.3,
+      0,
+      0,
+      1
+    ],
+    "d": [
+      0.2624,
+      -0.9531,
+      -0.0054,
+      0.0026,
+      1.1633
+    ]
+  },
+  {
+    "rgb": "rgbd_dataset_freiburg1_desk/rgb/1305031463.227784.png",
+    "depth": "rgbd_dataset_freiburg1_desk/depth/1305031463.217123.png",
+    "timestamp": 1305031463.227784,
+    "depth_timestamp": 1305031463.217123,
+    "sequence": "rgbd_dataset_freiburg1_desk",
+    "meters_per_unit": 0.0002,
+    "k": [
+      517.3,
+      0,
+      318.6,
+      0,
+      516.5,
+      255.3,
+      0,
+      0,
+      1
+    ],
+    "d": [
+      0.2624,
+      -0.9531,
+      -0.0054,
+      0.0026,
+      1.1633
+    ]
+  },
+  {
+    "rgb": "rgbd_dataset_freiburg1_desk/rgb/1305031463.260034.png",
+    "depth": "rgbd_dataset_freiburg1_desk/depth/1305031463.248719.png",
+    "timestamp": 1305031463.260034,
+    "depth_timestamp": 1305031463.248719,
+    "sequence": "rgbd_dataset_freiburg1_desk",
+    "meters_per_unit": 0.0002,
+    "k": [
+      517.3,
+      0,
+      318.6,
+      0,
+      516.5,
+      255.3,
+      0,
+      0,
+      1
+    ],
+    "d": [
+      0.2624,
+      -0.9531,
+      -0.0054,
+      0.0026,
+      1.1633
+    ]
+  },
+  {
+    "rgb": "rgbd_dataset_freiburg1_desk/rgb/1305031463.295737.png",
+    "depth": "rgbd_dataset_freiburg1_desk/depth/1305031463.278737.png",
+    "timestamp": 1305031463.295737,
+    "depth_timestamp": 1305031463.278737,
+    "sequence": "rgbd_dataset_freiburg1_desk",
+    "meters_per_unit": 0.0002,
+    "k": [
+      517.3,
+      0,
+      318.6,
+      0,
+      516.5,
+      255.3,
+      0,
+      0,
+      1
+    ],
+    "d": [
+      0.2624,
+      -0.9531,
+      -0.0054,
+      0.0026,
+      1.1633
+    ]
+  },
+  {
+    "rgb": "rgbd_dataset_freiburg1_desk/rgb/1305031463.327739.png",
+    "depth": "rgbd_dataset_freiburg1_desk/depth/1305031463.317110.png",
+    "timestamp": 1305031463.327739,
+    "depth_timestamp": 1305031463.31711,
+    "sequence": "rgbd_dataset_freiburg1_desk",
+    "meters_per_unit": 0.0002,
+    "k": [
+      517.3,
+      0,
+      318.6,
+      0,
+      516.5,
+      255.3,
+      0,
+      0,
+      1
+    ],
+    "d": [
+      0.2624,
+      -0.9531,
+      -0.0054,
+      0.0026,
+      1.1633
+    ]
+  },
+  {
+    "rgb": "rgbd_dataset_freiburg1_desk/rgb/1305031463.359750.png",
+    "depth": "rgbd_dataset_freiburg1_desk/depth/1305031463.348740.png",
+    "timestamp": 1305031463.35975,
+    "depth_timestamp": 1305031463.34874,
+    "sequence": "rgbd_dataset_freiburg1_desk",
+    "meters_per_unit": 0.0002,
+    "k": [
+      517.3,
+      0,
+      318.6,
+      0,
+      516.5,
+      255.3,
+      0,
+      0,
+      1
+    ],
+    "d": [
+      0.2624,
+      -0.9531,
+      -0.0054,
+      0.0026,
+      1.1633
+    ]
+  }
+]

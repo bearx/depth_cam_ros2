@@ -1,0 +1,25 @@
+depth_cam:
+  ros__parameters:
+    # Camera driver controls RGB resolution. Both depth outputs follow its pixel grid.
+    rgb_topic: /camera/color/image_raw
+    camera_info_topic: /camera/color/camera_info
+    input_transport: raw
+    input_rectified: false
+    depth_topic: /mono_depth/image
+    compressed_depth_topic: /mono_depth/image/compressedDepth
+    sample_every_n: 1
+    input_queue_depth: 6
+    cuda_graph: true
+    backend: depth_pro_2          # depth_pro_2 or dav2_metric
+    depth_pro:
+      device: cuda
+      precision: fp16
+      model: depthpro2-s
+      max_side: 512
+      window: 4
+    dav2:
+      device: cuda
+      precision: fp16
+      scene: indoor
+      short_side: 266
+      canvas_width: 476

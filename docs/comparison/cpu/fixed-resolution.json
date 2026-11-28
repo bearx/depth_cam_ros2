@@ -1,0 +1,800 @@
+{
+  "cpu": "AMD Ryzen 9 5900HX",
+  "input": "32 recorded and calibrated Astra Pro RGB frames, replayed cyclically at 1280x720",
+  "outputs": [
+    "32FC1",
+    "compressedDepth PNG"
+  ],
+  "sampling_interval": 1,
+  "warmup_frames": 4,
+  "runs": {
+    "apple512": {
+      "platform": "Linux-6.18.54.1-microsoft-standard-WSL2-x86_64-with-glibc2.39",
+      "rmw": "rmw_cyclonedds_cpp",
+      "source_frames": 32,
+      "width": 1280,
+      "height": 720,
+      "requested_hz": 10.0,
+      "seconds": 30.000474849017337,
+      "frames_sent": 300,
+      "pairs_in_window": 117,
+      "paired_hz": 3.899938270604818,
+      "paired_after_drain": 118,
+      "raw_in_window": 117,
+      "zip_in_window": 117,
+      "raw_per_second": [
+        4,
+        4,
+        4,
+        4,
+        4,
+        4,
+        4,
+        4,
+        3,
+        4,
+        4,
+        4,
+        4,
+        3,
+        4,
+        4,
+        4,
+        4,
+        4,
+        3,
+        4,
+        4,
+        4,
+        4,
+        4,
+        4,
+        3,
+        4,
+        4,
+        5
+      ],
+      "zip_per_second": [
+        4,
+        4,
+        4,
+        4,
+        4,
+        4,
+        4,
+        3,
+        4,
+        4,
+        4,
+        4,
+        3,
+        4,
+        4,
+        4,
+        4,
+        4,
+        4,
+        3,
+        4,
+        4,
+        4,
+        4,
+        4,
+        4,
+        3,
+        4,
+        4,
+        5
+      ],
+      "stage_frames": 118,
+      "stage_ms_p50_p95": {
+        "rgb_publish": [
+          3.068690508371219,
+          5.277974289492703
+        ],
+        "rgb_delivery": [
+          5.298417498124763,
+          8.708223961002659
+        ],
+        "input_queue": [
+          54.17706401203759,
+          94.17260535265085
+        ],
+        "rgb_prepare": [
+          6.653453499893658,
+          9.349275453132574
+        ],
+        "predict": [
+          244.58035298448522,
+          294.18527808156784
+        ],
+        "restore_pack_raw": [
+          3.853914502542466,
+          5.96542722341837
+        ],
+        "output_queue": [
+          0.15740001981612295,
+          0.26754437130875874
+        ],
+        "quantize": [
+          2.223329502157867,
+          3.2565627916483204
+        ],
+        "png_pack": [
+          10.070146512589417,
+          13.31544755666982
+        ],
+        "publish_queue": [
+          0.16547049744985998,
+          0.27633535210043175
+        ],
+        "raw_publish": [
+          3.1950734846759588,
+          4.329073750704992
+        ],
+        "zip_publish": [
+          0.6602465000469238,
+          0.9599636643542905
+        ],
+        "raw_delivery": [
+          10.081800006446429,
+          11.944191514339764
+        ],
+        "zip_delivery": [
+          9.285512991482392,
+          16.54696904297452
+        ]
+      },
+      "latency_ms_p50_p95": [
+        341.2156705016969,
+        413.94826296454994
+      ],
+      "settings": {
+        "input_rectified": "false",
+        "camera_info_reliable": "true",
+        "camera_info_transient_local": "true",
+        "input_transport": "raw",
+        "input_reliable": "true",
+        "sample_every_n": 1,
+        "backend": "depth_pro_2",
+        "depth_pro.window": 4,
+        "depth_pro.max_side": 512,
+        "cpu_threads": 8,
+        "depth_pro.device": "cpu"
+      }
+    },
+    "dav266-fp32": {
+      "platform": "Linux-6.18.54.1-microsoft-standard-WSL2-x86_64-with-glibc2.39",
+      "rmw": "rmw_cyclonedds_cpp",
+      "source_frames": 32,
+      "width": 1280,
+      "height": 720,
+      "requested_hz": 10.0,
+      "seconds": 30.00044852399151,
+      "frames_sent": 300,
+      "pairs_in_window": 163,
+      "paired_hz": 5.433252101869346,
+      "paired_after_drain": 165,
+      "raw_in_window": 163,
+      "zip_in_window": 163,
+      "raw_per_second": [
+        3,
+        6,
+        4,
+        5,
+        4,
+        6,
+        6,
+        5,
+        7,
+        7,
+        6,
+        5,
+        6,
+        5,
+        5,
+        6,
+        5,
+        5,
+        7,
+        6,
+        7,
+        6,
+        6,
+        5,
+        6,
+        4,
+        5,
+        6,
+        4,
+        5
+      ],
+      "zip_per_second": [
+        3,
+        6,
+        4,
+        5,
+        4,
+        6,
+        6,
+        5,
+        7,
+        7,
+        6,
+        5,
+        6,
+        5,
+        5,
+        6,
+        5,
+        5,
+        7,
+        6,
+        7,
+        6,
+        6,
+        5,
+        6,
+        4,
+        5,
+        5,
+        5,
+        5
+      ],
+      "stage_frames": 165,
+      "stage_ms_p50_p95": {
+        "rgb_publish": [
+          4.141091980272904,
+          7.2086062049493185
+        ],
+        "rgb_delivery": [
+          6.860791007056832,
+          10.022409417433662
+        ],
+        "input_queue": [
+          51.44354302319698,
+          90.98140601417981
+        ],
+        "rgb_prepare": [
+          4.996791016310453,
+          7.440449809655546
+        ],
+        "predict": [
+          170.63875097665004,
+          227.7405588130932
+        ],
+        "restore_pack_raw": [
+          2.91714898776263,
+          5.495916196377946
+        ],
+        "output_queue": [
+          0.1370779937133193,
+          0.252676208037883
+        ],
+        "quantize": [
+          1.5540339809376746,
+          2.5535794149618583
+        ],
+        "png_pack": [
+          10.166171996388584,
+          15.114751999499276
+        ],
+        "publish_queue": [
+          0.13692400534637272,
+          0.2994670183397825
+        ],
+        "raw_publish": [
+          3.483331995084882,
+          4.7803777968510985
+        ],
+        "zip_publish": [
+          0.8314329897984862,
+          1.3932787871453904
+        ],
+        "raw_delivery": [
+          10.275103995809332,
+          14.721035805996507
+        ],
+        "zip_delivery": [
+          9.684730001026765,
+          16.93138540722429
+        ]
+      },
+      "latency_ms_p50_p95": [
+        270.8608740067575,
+        354.59470219211653
+      ],
+      "settings": {
+        "input_rectified": "false",
+        "camera_info_reliable": "true",
+        "camera_info_transient_local": "true",
+        "input_transport": "raw",
+        "input_reliable": "true",
+        "sample_every_n": 1,
+        "backend": "dav2_metric",
+        "dav2.short_side": 266,
+        "dav2.canvas_width": 476,
+        "cpu_threads": 8,
+        "dav2.device": "cpu",
+        "dav2.precision": "fp32"
+      }
+    },
+    "dav266-int8": {
+      "platform": "Linux-6.18.54.1-microsoft-standard-WSL2-x86_64-with-glibc2.39",
+      "rmw": "rmw_cyclonedds_cpp",
+      "source_frames": 32,
+      "width": 1280,
+      "height": 720,
+      "requested_hz": 10.0,
+      "seconds": 30.00042739501805,
+      "frames_sent": 300,
+      "pairs_in_window": 165,
+      "paired_hz": 5.49992164536297,
+      "paired_after_drain": 167,
+      "raw_in_window": 165,
+      "zip_in_window": 165,
+      "raw_per_second": [
+        5,
+        7,
+        5,
+        6,
+        6,
+        6,
+        5,
+        5,
+        6,
+        5,
+        5,
+        6,
+        6,
+        6,
+        5,
+        5,
+        6,
+        6,
+        6,
+        5,
+        5,
+        5,
+        4,
+        4,
+        5,
+        6,
+        6,
+        6,
+        6,
+        6
+      ],
+      "zip_per_second": [
+        5,
+        7,
+        5,
+        6,
+        6,
+        6,
+        5,
+        5,
+        6,
+        5,
+        5,
+        6,
+        6,
+        6,
+        5,
+        5,
+        6,
+        6,
+        6,
+        5,
+        5,
+        5,
+        4,
+        4,
+        5,
+        6,
+        6,
+        6,
+        6,
+        6
+      ],
+      "stage_frames": 167,
+      "stage_ms_p50_p95": {
+        "rgb_publish": [
+          4.6094309946056455,
+          7.8522065858123815
+        ],
+        "rgb_delivery": [
+          7.346177997533232,
+          10.753056613611989
+        ],
+        "input_queue": [
+          44.41768702236004,
+          87.29943949729204
+        ],
+        "rgb_prepare": [
+          5.5674409959465265,
+          8.556910493643954
+        ],
+        "predict": [
+          167.84258600091562,
+          229.44519670854788
+        ],
+        "restore_pack_raw": [
+          3.257117001339793,
+          4.685555200558154
+        ],
+        "output_queue": [
+          0.16422400949522853,
+          0.27155979187227774
+        ],
+        "quantize": [
+          1.6803480102680624,
+          2.5878582149744034
+        ],
+        "png_pack": [
+          15.106182981980965,
+          21.11661639937665
+        ],
+        "publish_queue": [
+          0.14124700101092458,
+          0.25014899729285384
+        ],
+        "raw_publish": [
+          3.9593990077264607,
+          5.42268798162695
+        ],
+        "zip_publish": [
+          1.8032700172625482,
+          2.8335111885098736
+        ],
+        "raw_delivery": [
+          12.09644798655063,
+          15.562167784082698
+        ],
+        "zip_delivery": [
+          10.752406000392511,
+          16.882898297626518
+        ]
+      },
+      "latency_ms_p50_p95": [
+        269.9158899777103,
+        349.84508050838485
+      ],
+      "settings": {
+        "input_rectified": "false",
+        "camera_info_reliable": "true",
+        "camera_info_transient_local": "true",
+        "input_transport": "raw",
+        "input_reliable": "true",
+        "sample_every_n": 1,
+        "backend": "dav2_metric",
+        "dav2.short_side": 266,
+        "dav2.canvas_width": 476,
+        "cpu_threads": 8,
+        "dav2.device": "cpu",
+        "dav2.precision": "int8"
+      }
+    },
+    "apple-native": {
+      "platform": "Linux-6.18.54.1-microsoft-standard-WSL2-x86_64-with-glibc2.39",
+      "rmw": "rmw_cyclonedds_cpp",
+      "source_frames": 32,
+      "width": 1280,
+      "height": 720,
+      "requested_hz": 10.0,
+      "seconds": 35.000523055001395,
+      "frames_sent": 350,
+      "pairs_in_window": 11,
+      "paired_hz": 0.3142810175354838,
+      "paired_after_drain": 13,
+      "raw_in_window": 11,
+      "zip_in_window": 11,
+      "raw_per_second": [
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        1,
+        0,
+        0,
+        1,
+        0,
+        0,
+        1,
+        0,
+        0,
+        1,
+        0,
+        0,
+        1,
+        0,
+        0,
+        1,
+        0,
+        0,
+        1,
+        0,
+        0,
+        1,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        1
+      ],
+      "zip_per_second": [
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        1,
+        0,
+        0,
+        1,
+        0,
+        0,
+        1,
+        0,
+        0,
+        1,
+        0,
+        0,
+        1,
+        0,
+        0,
+        1,
+        0,
+        0,
+        1,
+        0,
+        0,
+        1,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        1
+      ],
+      "stage_frames": 13,
+      "stage_ms_p50_p95": {
+        "rgb_publish": [
+          3.982662019552663,
+          5.491085594985633
+        ],
+        "rgb_delivery": [
+          6.5557530033402145,
+          10.818358999677
+        ],
+        "input_queue": [
+          23.635513003682718,
+          1225.2733673900325
+        ],
+        "rgb_prepare": [
+          6.826183991506696,
+          7.822010206291451
+        ],
+        "predict": [
+          3176.8279139942024,
+          3501.9220055837645
+        ],
+        "restore_pack_raw": [
+          4.703648999566212,
+          6.380075198831037
+        ],
+        "output_queue": [
+          0.1850789994932711,
+          0.24175100843422112
+        ],
+        "quantize": [
+          2.548966003814712,
+          4.025812202598898
+        ],
+        "png_pack": [
+          14.587199984816834,
+          15.43916460359469
+        ],
+        "publish_queue": [
+          0.18914099200628698,
+          0.41287381318397764
+        ],
+        "raw_publish": [
+          3.989929973613471,
+          6.867406790843231
+        ],
+        "zip_publish": [
+          0.8107670000754297,
+          1.4833820110652591
+        ],
+        "raw_delivery": [
+          13.893680006731302,
+          30.64016419230029
+        ],
+        "zip_delivery": [
+          12.850444007199258,
+          30.675676994724192
+        ]
+      },
+      "latency_ms_p50_p95": [
+        3272.247444023378,
+        4737.207638198739
+      ],
+      "settings": {
+        "input_rectified": "false",
+        "camera_info_reliable": "true",
+        "camera_info_transient_local": "true",
+        "input_transport": "raw",
+        "input_reliable": "true",
+        "sample_every_n": 1,
+        "backend": "depth_pro_2",
+        "depth_pro.window": 4,
+        "depth_pro.max_side": 0,
+        "cpu_threads": 8,
+        "depth_pro.device": "cpu"
+      }
+    },
+    "dav-native": {
+      "platform": "Linux-6.18.54.1-microsoft-standard-WSL2-x86_64-with-glibc2.39",
+      "rmw": "rmw_cyclonedds_cpp",
+      "source_frames": 32,
+      "width": 1280,
+      "height": 720,
+      "requested_hz": 10.0,
+      "seconds": 30.00075139699038,
+      "frames_sent": 300,
+      "pairs_in_window": 11,
+      "paired_hz": 0.3666574831556885,
+      "paired_after_drain": 13,
+      "raw_in_window": 11,
+      "zip_in_window": 11,
+      "raw_per_second": [
+        0,
+        0,
+        1,
+        0,
+        0,
+        1,
+        0,
+        1,
+        0,
+        0,
+        1,
+        0,
+        0,
+        1,
+        0,
+        1,
+        0,
+        0,
+        1,
+        0,
+        0,
+        1,
+        0,
+        1,
+        0,
+        0,
+        1,
+        0,
+        0,
+        1
+      ],
+      "zip_per_second": [
+        0,
+        0,
+        1,
+        0,
+        0,
+        1,
+        0,
+        1,
+        0,
+        0,
+        1,
+        0,
+        0,
+        1,
+        0,
+        1,
+        0,
+        0,
+        1,
+        0,
+        0,
+        1,
+        0,
+        1,
+        0,
+        0,
+        1,
+        0,
+        0,
+        1
+      ],
+      "stage_frames": 13,
+      "stage_ms_p50_p95": {
+        "rgb_publish": [
+          3.4954209986608475,
+          9.457773988833647
+        ],
+        "rgb_delivery": [
+          7.438942993758246,
+          12.652664788765831
+        ],
+        "input_queue": [
+          29.965230001835153,
+          766.574047208994
+        ],
+        "rgb_prepare": [
+          5.023949983296916,
+          6.792584212962537
+        ],
+        "predict": [
+          2613.4331570065115,
+          2809.016965405317
+        ],
+        "restore_pack_raw": [
+          2.6731349935289472,
+          4.2738288058899325
+        ],
+        "output_queue": [
+          0.1701849978417158,
+          0.21335919736884532
+        ],
+        "quantize": [
+          1.667197997448966,
+          2.077596395974979
+        ],
+        "png_pack": [
+          7.50258399057202,
+          9.38691159826703
+        ],
+        "publish_queue": [
+          0.1476600009482354,
+          0.5935849971137925
+        ],
+        "raw_publish": [
+          2.803901006700471,
+          4.190832393942399
+        ],
+        "zip_publish": [
+          0.6166140083223581,
+          0.8471639943309128
+        ],
+        "raw_delivery": [
+          10.249973012832925,
+          13.859424996189771
+        ],
+        "zip_delivery": [
+          9.401746006915346,
+          12.560088001191613
+        ]
+      },
+      "latency_ms_p50_p95": [
+        2672.0671509974636,
+        3581.032691412836
+      ],
+      "settings": {
+        "input_rectified": "false",
+        "camera_info_reliable": "true",
+        "camera_info_transient_local": "true",
+        "input_transport": "raw",
+        "input_reliable": "true",
+        "sample_every_n": 1,
+        "backend": "dav2_metric",
+        "dav2.short_side": 728,
+        "dav2.canvas_width": 1288,
+        "cpu_threads": 8,
+        "dav2.device": "cpu",
+        "dav2.precision": "fp32"
+      }
+    }
+  }
+}

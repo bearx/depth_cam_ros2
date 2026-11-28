@@ -1,0 +1,9 @@
+{
+  "sample": "kitti/image/2011_10_03_drive_0047_sync_image_0000000527_image_02.png",
+  "frame": 21,
+  "x": 431,
+  "y": 125,
+  "measured_m": 15.51171875,
+  "predicted_m": 4287.59521484375,
+  "error_m": 4272.08349609375
+}
